@@ -4,13 +4,15 @@ import LoginPage from './pages/Auth/LoginPage';
 import Dashboard from './components/Dashboard/Dashboard';
 import './App.css';
 import AllJobSources from './pages/DashboardPages/AllJobSources';
-import JobPosts from './pages/DashboardPages/AllJobPosts';
+// import JobPosts from './pages/DashboardPages/AllJobPosts';
 import CreateJobSource from './pages/DashboardPages/CreateJobSource';
 import DashboardHome from './pages/DashboardPages/DashboardHome';
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import UserData from './pages/DashboardPages/UserData';
 import ScrollToTop from './ScrollToTop';
+import ApplicationCout from './pages/DashboardPages/ApplicationCout';
+import JobPosts from './pages/DashboardPages/AllJobPosts/AllJobPosts';
 
 function App() {
   return (
@@ -45,6 +47,7 @@ function App() {
           <Route path="all-job-posts" element={<JobPosts />} />
           <Route path="create-job-source" element={<CreateJobSource />} />
           <Route path="user-data" element={<UserData />} />
+          <Route path="application-cout" element={<ApplicationCout />} />
           
           {/* Default dashboard route */}
 <Route index element={<DashboardHome />} />

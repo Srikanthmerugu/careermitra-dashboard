@@ -1,13 +1,13 @@
 import { NavLink } from 'react-router-dom';
 import { useAuth } from '../Auth/AuthContext';
-import { 
+import {
   HiHome,
   HiFolder,
   HiDocumentText,
   HiPlusCircle,
   HiLogout
 } from 'react-icons/hi';
-import { 
+import {
   RiGovernmentFill,
   RiFileList2Line
 } from 'react-icons/ri';
@@ -25,7 +25,7 @@ export default function Sidebar({ isOpen, toggleSidebar }) {
           <img src={img} alt="CareerMitra Logo" className="h-10" />
         ) : (
           <div className="w-10 h-10 flex items-center justify-center">
-            <img src={img} alt="CM" className="h-8" />
+            <img src={img} alt="CareerMitra_logo" className="h-8" />
           </div>
         )}
       </div>
@@ -34,9 +34,8 @@ export default function Sidebar({ isOpen, toggleSidebar }) {
       <div className="flex-1 overflow-y-auto py-4 px-2 space-y-1">
         <NavLink
           to="/"
-          className={({ isActive }) => 
-            `flex items-center p-3 mx-1 rounded-lg transition-all ${
-              isActive ? 'bg-white text-orange-600 shadow-md' : 'text-gray-700 hover:bg-orange-50 hover:text-green-700'
+          className={({ isActive }) =>
+            `flex items-center p-3 mx-1 rounded-lg transition-all ${isActive ? 'bg-white text-orange-600 shadow-md' : 'text-gray-700 hover:bg-orange-50 hover:text-green-700'
             }`
           }
         >
@@ -46,9 +45,8 @@ export default function Sidebar({ isOpen, toggleSidebar }) {
 
         <NavLink
           to="/all-job-sources"
-          className={({ isActive }) => 
-            `flex items-center p-3 mx-1 rounded-lg transition-all ${
-              isActive ? 'bg-white text-orange-600 shadow-md' : 'text-gray-700 hover:bg-orange-50 hover:text-green-700'
+          className={({ isActive }) =>
+            `flex items-center p-3 mx-1 rounded-lg transition-all ${isActive ? 'bg-white text-orange-600 shadow-md' : 'text-gray-700 hover:bg-orange-50 hover:text-green-700'
             }`
           }
         >
@@ -58,22 +56,20 @@ export default function Sidebar({ isOpen, toggleSidebar }) {
 
         <NavLink
           to="/all-job-posts"
-          className={({ isActive }) => 
-            `flex items-center p-3 mx-1 rounded-lg transition-all ${
-              isActive ? 'bg-white text-orange-600 shadow-md' : 'text-gray-700 hover:bg-orange-50 hover:text-green-700'
+          className={({ isActive }) =>
+            `flex items-center p-3 mx-1 rounded-lg transition-all ${isActive ? 'bg-white text-orange-600 shadow-md' : 'text-gray-700 hover:bg-orange-50 hover:text-green-700'
             }`
           }
         >
           <RiFileList2Line className={`text-xl ${isOpen ? 'mr-3' : 'mx-auto'}`} />
-          {isOpen && <span className="font-medium">Job Posts</span>} 
+          {isOpen && <span className="font-medium">Job Posts</span>}
           {/* <sapn className="text-xs bg-red-500 rounded-full p-1 text-white ml-8">11</sapn> */}
         </NavLink>
 
         <NavLink
           to="/create-job-source"
-          className={({ isActive }) => 
-            `flex items-center p-3 mx-1 rounded-lg transition-all ${
-              isActive ? 'bg-white text-orange-600 shadow-md' : 'text-gray-700 hover:bg-orange-50 hover:text-green-700'
+          className={({ isActive }) =>
+            `flex items-center p-3 mx-1 rounded-lg transition-all ${isActive ? 'bg-white text-orange-600 shadow-md' : 'text-gray-700 hover:bg-orange-50 hover:text-green-700'
             }`
           }
         >
@@ -83,16 +79,27 @@ export default function Sidebar({ isOpen, toggleSidebar }) {
 
 
 
-<NavLink
+        <NavLink
           to="/user-data"
-          className={({ isActive }) => 
-            `flex items-center p-3 mx-1 rounded-lg transition-all ${
-              isActive ? 'bg-white text-orange-600 shadow-md' : 'text-gray-700 hover:bg-orange-50 hover:text-green-700'
+          className={({ isActive }) =>
+            `flex items-center p-3 mx-1 rounded-lg transition-all ${isActive ? 'bg-white text-orange-600 shadow-md' : 'text-gray-700 hover:bg-orange-50 hover:text-green-700'
             }`
           }
         >
           <FaUsers className={`text-xl ${isOpen ? 'mr-3' : 'mx-auto'}`} />
           {isOpen && <span className="font-medium">Users Data</span>}
+        </NavLink>
+
+
+        <NavLink
+          to="/application-cout"
+          className={({ isActive }) =>
+            `flex items-center p-3 mx-1 rounded-lg transition-all ${isActive ? 'bg-white text-orange-600 shadow-md' : 'text-gray-700 hover:bg-orange-50 hover:text-green-700'
+            }`
+          }
+        >
+          <FaUsers className={`text-xl ${isOpen ? 'mr-3' : 'mx-auto'}`} />
+          {isOpen && <span className="font-medium">Application Track</span>}
         </NavLink>
 
 
@@ -103,7 +110,7 @@ export default function Sidebar({ isOpen, toggleSidebar }) {
 
       {/* Logout Button */}
       <div className="p-4 border-t border-gray-200">
-        <button 
+        <button
           onClick={logout}
           className="flex items-center justify-start p-3 w-full rounded-lg bg-orange-500 text-orange-50 hover:bg-orange-50 hover:text-green-700 transition-all"
         >

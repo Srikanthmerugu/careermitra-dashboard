@@ -6,7 +6,7 @@ import 'react-toastify/dist/ReactToastify.css';
 import img from '../../assets/image.png'
 
 export default function LoginPage() {
-  const [email, setEmail] = useState('john.doe112@example.com');
+  const [email, setEmail] = useState('venkatesh@mavengroup.in');
   const [password, setPassword] = useState('securePassword123');
   const [loading, setLoading] = useState(false);
   const [showPassword, setShowPassword] = useState(false);

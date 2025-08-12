@@ -77,6 +77,26 @@ const CreateJobSource = () => {
             </p>
           </div>
 
+          <div className='flex justify-center'>-- OR -- </div>
+
+          <div>
+            <label htmlFor="websiteUrl" className="block text-sm font-medium text-gray-700 mb-1">
+              Bulk URL Upload
+            </label>
+            <input
+              type="file"
+              id="websiteUrl"
+              className="w-full px-4 py-2 border bg-white outline-0 border-gray-300 rounded-md focus:ring-2 focus:ring-orange-500 focus:border-orange-500"
+              placeholder="https://example.com"
+              // value={websiteUrl}
+              // onChange={(e) => setWebsiteUrl(e.target.value)}
+              // required
+            />
+            <p className="mt-1 text-sm text-gray-500">
+              Upload the Excel file with the full job source website URL.
+            </p>
+          </div>
+
           <button
             type="submit"
             disabled={loading}
